@@ -1,0 +1,27 @@
+﻿# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Media files
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+
+avatarVideo/
+bannerNatria/
+bg_music/
+output/
+topVideo/
+underVideo/
+v2 test materials/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
